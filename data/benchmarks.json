@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-07T17:54:33.068136+00:00",
+  "generated_at": "2026-12-08T14:22:50.501130+00:00",
   "sample_size": 100,
   "medians": {
-    "commits30": 61,
+    "commits30": 75.0,
     "daysInactive": 1,
     "contributors": 98,
-    "closeRate": 0.288,
-    "relFreq": 6.79,
-    "avgClose": 0.33,
-    "avgComments": 0.845,
-    "fehlerProd": 0.0336,
-    "forkRatio": 0.1331,
-    "starsTage": 98.617
+    "closeRate": 0.3226,
+    "relFreq": 8.05,
+    "avgClose": 0.83,
+    "avgComments": 0.89,
+    "fehlerProd": 0.0318,
+    "forkRatio": 0.1282,
+    "starsTage": 99.1025
   },
   "top_languages": [
     [
       "Python",
-      25
+      26
     ],
     [
       "TypeScript",
@@ -24,7 +24,7 @@
     ],
     [
       "JavaScript",
-      12
+      11
     ],
     [
       "Go",
