@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T19:44:53.441936+00:00",
+  "generated_at": "2026-12-10T18:08:09.579917+00:00",
   "sample_size": 100,
   "medians": {
-    "commits30": 80,
+    "commits30": 95.5,
     "daysInactive": 1,
     "contributors": 98,
-    "closeRate": 0.3094,
-    "relFreq": 8.05,
-    "avgClose": 0.29,
-    "avgComments": 0.825,
-    "fehlerProd": 0.0343,
+    "closeRate": 0.3077,
+    "relFreq": 7.525,
+    "avgClose": 0.33,
+    "avgComments": 0.83,
+    "fehlerProd": 0.0282,
     "forkRatio": 0.1269,
-    "starsTage": 100.2445
+    "starsTage": 100.2915
   },
   "top_languages": [
     [
@@ -51,7 +51,7 @@
       3
     ],
     [
-      "HTML",
+      "Jupyter Notebook",
       2
     ]
   ]
