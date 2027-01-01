@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:03:27.828278+00:00",
+  "generated_at": "2027-01-01T14:12:22.137470+00:00",
   "sample_size": 100,
   "medians": {
     "commits30": 78.0,
@@ -7,11 +7,11 @@
     "contributors": 98,
     "closeRate": 0.25,
     "relFreq": 7.73,
-    "avgClose": 0.2,
-    "avgComments": 0.825,
-    "fehlerProd": 0.0132,
+    "avgClose": 0.35,
+    "avgComments": 0.8,
+    "fehlerProd": 0.0134,
     "forkRatio": 0.1251,
-    "starsTage": 104.374
+    "starsTage": 104.3285
   },
   "top_languages": [
     [
